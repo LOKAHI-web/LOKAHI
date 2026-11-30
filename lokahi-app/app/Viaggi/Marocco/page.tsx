@@ -573,6 +573,7 @@ export default function MaroccoPage() {
             </section>
 
             {/* PULSANTE FISSO CHE SEGUE LO SCORRIMENTO */}
+            {/*
             <a
                 href="https://docs.google.com/forms/d/e/1FAIpQLSdZBnupo594iAPu8DS9_Ydzt_nIOV-yLgqZwFIMPUUy4Lxb0A/viewform?usp=header"
                 target="_blank"
@@ -581,6 +582,7 @@ export default function MaroccoPage() {
             >
                 Blocca il tuo posto →
             </a>
+            */}
         </main>
     );
 }
