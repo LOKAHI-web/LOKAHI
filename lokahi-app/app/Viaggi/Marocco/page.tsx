@@ -529,9 +529,11 @@ export default function MaroccoPage() {
                         </div> */}
                         </div>
                     </div>
+                   {/* 
                     <p className="mt-10 text-lg font-semibold">
                         Blocca il tuo posto cliccando sul pulsante in basso.
                     </p>
+                    */}
                 </div>
             </section>
 
