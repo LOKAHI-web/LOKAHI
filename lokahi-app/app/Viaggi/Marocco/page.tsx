@@ -197,7 +197,9 @@ export default function MaroccoPage() {
 
                 <div className="absolute inset-0 bg-gradient-to-t from-[#29150e] via-[#402216]/55 to-[#402216]/20" />
 
-
+                <div className="absolute left-1/2 top-[35%] z-20 -translate-x-1/2 -rotate-6 rounded-xl bg-[#ef8b43] px-8 py-4 text-2xl font-black tracking-[0.22em] text-[#402216] shadow-xl md:px-12 md:py-5 md:text-4xl">
+                    SOLD OUT
+                </div>
                 <div className="relative z-10 mx-auto w-full max-w-6xl px-6 pb-14 pt-36 text-white md:px-12 md:pb-20">
                     <Link
                         href="/#viaggi"
@@ -534,6 +536,7 @@ export default function MaroccoPage() {
             </section>
 
             {/* PULSANTE FISSO CHE SEGUE LO SCORRIMENTO */}
+           {/*
             <a
                 href="https://docs.google.com/forms/d/e/1FAIpQLSdZBnupo594iAPu8DS9_Ydzt_nIOV-yLgqZwFIMPUUy4Lxb0A/viewform?usp=header"
                 target="_blank"
@@ -542,6 +545,8 @@ export default function MaroccoPage() {
             >
                 Blocca il tuo posto →
             </a>
+            */}
+
             {/* CHIUSURA */}
             <section className="bg-[#402216] px-6 pb-32 pt-16 text-center text-white md:px-12 md:pb-28 md:pt-20">
                 <div className="mx-auto max-w-3xl">
