@@ -108,7 +108,7 @@ const trips = [
   {
     destination: "Giappone",
     dates: "24 ottobre - 4 novembre 2027",
-    status: "Prossimamente",
+    status: "Iscrizioni aperte",
     href: "https://tempodiviaggi.it/trip-tickets/2027-giappone-24-ottobre/",
     description:
       "Tradizioni, città sorprendenti, colori d’autunno e un viaggio di gruppo indimenticabile.",
