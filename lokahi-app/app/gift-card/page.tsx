@@ -153,10 +153,20 @@ export default function GiftCardPage() {
                         </div>
                     </div>
                 </div>
+                <div className="mx-auto my-12 max-w-3xl rounded-[30px] border border-[#ef8b43]/30 bg-white px-6 py-7 text-center shadow-lg md:px-10">
+                    <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#ef8b43]">
+                        Validità
+                    </p>
+
+                    <p className="mt-3 text-xl font-bold text-[#402216] md:text-2xl">
+                        La Gift Card è valida per 12 mesi
+                    </p>
+
+                    <p className="mt-2 text-[#6d6964]">
+                        La validità decorre dalla data di acquisto.
+                    </p>
+                </div>
             </section>
-            <p className="mt-4 text-sm leading-6 text-[#6d6964]">
-                La Gift Card è valida per 12 mesi dalla data di acquisto.
-            </p>
 
             {/* CHIUSURA */}
             <section className="px-6 pb-12 md:px-12">
