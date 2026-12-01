@@ -199,7 +199,7 @@ export default function Home() {
             ☰ Menu
           </summary>
 
-          <nav className="absolute right-0 top-12 flex w-56 flex-col gap-1 rounded-2xl bg-[#402216] p-3 text-sm text-white shadow-xl">
+          <nav className="absolute right-0 top-12 flex max-h-[70vh] w-56 flex-col gap-1 overflow-y-auto rounded-2xl bg-[#402216] p-3 text-sm text-white shadow-xl">
             <a className="rounded-xl px-4 py-3 hover:bg-white/10" href="#viaggi">
               Viaggi
             </a>
@@ -220,7 +220,12 @@ export default function Home() {
             <a className="rounded-xl px-4 py-3 hover:bg-white/10" href="#faq">
               FAQ
             </a>
-
+            <a
+              className="rounded-xl px-4 py-3 hover:bg-white/10"
+              href="/gift-card"
+            >
+              Gift Card
+            </a>
             <a
               className="mt-1 rounded-xl bg-[#ef8b43] px-4 py-3 font-semibold text-[#402216]"
               href="#contatti"

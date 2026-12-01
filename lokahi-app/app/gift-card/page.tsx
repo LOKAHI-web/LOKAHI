@@ -41,13 +41,15 @@ export default function GiftCardPage() {
                         </p>
 
                         <h1 className="mt-6 text-5xl font-bold leading-[0.95] tracking-[-0.06em] md:text-7xl">
-                            Un viaggio è un regalo che resta.
+                            Basta regali inutili. 
+                            Regala qualcosa che lasci il segno 
                         </h1>
 
                         <p className="mt-8 max-w-xl text-lg leading-8 text-[#6d6964] md:text-xl">
-                            Con la Gift Card LOKAHI puoi regalare molto più di
-                            una partenza: nuovi luoghi, nuove amicizie e ricordi
-                            da portare con sé.
+                          Regala a una persona speciale la possibilità di vivere un’esperienza 
+                          fuori dall’ordinario, di staccare dalla routine, sentirsi libera di essere sé stessa 
+                          in un ambiente queer e collezionare momenti felici che resteranno nei suoi ricordi. 
+                          Perché gli oggetti si dimenticano, le emozioni no.
                         </p>
 
                         <a
