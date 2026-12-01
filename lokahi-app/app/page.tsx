@@ -181,16 +181,16 @@ export default function Home() {
             FAQ
           </a>
           <a
-            href="#contatti"
-            className="rounded-full bg-[#ef8b43] px-5 py-2.5 font-semibold text-[#402216] transition hover:bg-[#ff9c55]"
-          >
-            Richiedi informazioni
-          </a>
-          <a
             href="/gift-card"
             className="transition hover:text-orange-300"
           >
             Gift Card
+          </a>
+          <a
+            href="#contatti"
+            className="rounded-full bg-[#ef8b43] px-5 py-2.5 font-semibold text-[#402216] transition hover:bg-[#ff9c55]"
+          >
+            Richiedi informazioni
           </a>
         </nav>
 
