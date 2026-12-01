@@ -290,8 +290,11 @@ export default function Home() {
               .filter(
                 (trip) =>
                   trip.destination !== "Messico" &&
-                  trip.destination !== "Islanda" &&
                   trip.destination !== "Mercatini di Natale" &&
+                  !(
+                    trip.destination === "Islanda" &&
+                    trip.dates === "22 novembre - 29 novembre 2026"
+                  ) &&
                   !(
                     trip.destination === "Surf Week Fuerteventura" &&
                     trip.dates === "30 dicembre 2026 - 5 gennaio 2027"
