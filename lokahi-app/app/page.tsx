@@ -186,6 +186,12 @@ export default function Home() {
           >
             Richiedi informazioni
           </a>
+          <a
+            href="/gift-card"
+            className="transition hover:text-orange-300"
+          >
+            Gift Card
+          </a>
         </nav>
 
         <details className="relative md:hidden">
