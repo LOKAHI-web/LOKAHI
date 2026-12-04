@@ -56,7 +56,7 @@ export default function GiftCardPage() {
                             href="mailto:lokahi.form@gmail.com?subject=Richiesta Gift Card LOKAHI"
                             className="mt-10 inline-flex rounded-full bg-[#ef8b43] px-8 py-4 text-lg font-bold transition hover:scale-105 hover:bg-[#402216] hover:text-white"
                         >
-                            Richiedi la Gift Card →
+                            Scrivici per maggiori informazioni →
                         </a>
 
                         <p className="mt-4 text-sm text-[#796359]">
@@ -185,9 +185,9 @@ export default function GiftCardPage() {
                         href="https://docs.google.com/forms/d/e/1FAIpQLSfdzYEYxyqELyG0FXW4FRiEcIOQHQN95if5oRIH1dPcgHyeOQ/viewform?usp=header"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex rounded-full bg-[#402216] px-8 py-4 font-bold text-white transition hover:scale-105"
+                        className="fixed bottom-5 left-1/2 z-50 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#ef8b43] px-7 py-4 text-sm font-bold text-[#402216] shadow-2xl transition hover:scale-105 hover:bg-[#402216] hover:text-white md:text-base"
                     >
-                        Richiedi il tuo buono regalo →
+                        Crea la tua Gift Card →
                     </a>
                 </div>
             </section>
