@@ -41,15 +41,15 @@ export default function GiftCardPage() {
                         </p>
 
                         <h1 className="mt-6 text-5xl font-bold leading-[0.95] tracking-[-0.06em] md:text-7xl">
-                            Basta regali inutili. 
-                            Regala qualcosa che lasci il segno 
+                            Basta regali inutili.
+                            Regala qualcosa che lasci il segno
                         </h1>
 
                         <p className="mt-8 max-w-xl text-lg leading-8 text-[#6d6964] md:text-xl">
-                          Regala a una persona speciale la possibilità di vivere un’esperienza 
-                          fuori dall’ordinario, di staccare dalla routine, sentirsi libera di essere sé stessa 
-                          in un ambiente queer e collezionare momenti felici che resteranno nei suoi ricordi. 
-                          Perché gli oggetti si dimenticano, le emozioni no.
+                            Regala a una persona speciale la possibilità di vivere un’esperienza
+                            fuori dall’ordinario, di staccare dalla routine, sentirsi libera di essere sé stessa
+                            in un ambiente queer e collezionare momenti felici che resteranno nei suoi ricordi.
+                            Perché gli oggetti si dimenticano, le emozioni no.
                         </p>
 
                         <a
@@ -182,8 +182,10 @@ export default function GiftCardPage() {
                     </h2>
 
                     <a
-                        href="mailto:lokahi.form@gmail.com?subject=Richiesta Gift Card LOKAHI"
-                        className="mt-10 inline-flex rounded-full bg-[#402216] px-8 py-4 text-lg font-bold text-white transition hover:scale-105 hover:bg-white hover:text-[#402216]"
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSfdzYEYxyqELyG0FXW4FRiEcIOQHQN95if5oRIH1dPcgHyeOQ/viewform?usp=header"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex rounded-full bg-[#402216] px-8 py-4 font-bold text-white transition hover:scale-105"
                     >
                         Richiedi il tuo buono regalo →
                     </a>
