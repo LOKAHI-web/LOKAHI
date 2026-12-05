@@ -58,10 +58,6 @@ export default function GiftCardPage() {
                         >
                             Scrivici per maggiori informazioni →
                         </a>
-
-                        <p className="mt-4 text-sm text-[#796359]">
-                            Successivamente collegheremo qui il Google Form.
-                        </p>
                     </div>
 
                     <div className="overflow-hidden rounded-[36px] bg-white p-4 shadow-[0_24px_70px_rgba(64,34,22,0.15)]">
