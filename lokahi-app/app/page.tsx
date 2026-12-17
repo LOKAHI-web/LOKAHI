@@ -42,12 +42,13 @@ const trips = [
   {
     destination: "Surf Week Fuerteventura",
     dates: "6 gennaio 2027 - 12 gennaio 2027",
-    status: "Iscrizioni aperte",
-    href: "https://booking.dreamwavesurf.com/it/product/lokahi-surf-week-fuerteventura-1/accommodation",
+    status: "Sold out",
+    href: "/Viaggi/Fuerteventura-gennaio",
+    waitlistHref:
+      "https://docs.google.com/forms/d/e/1FAIpQLScy2OaCKh1EJCoa37mY-43ilQyZfKj7D9snT-cIyAVGiTV3Hg/viewform?usp=publish-editor",
     description:
-      "Un Capodanno tra oceano, surf, surf skate, dry surf, trekking, natura e nuove amicizie queer.",
-    image:
-      "https://4action.s3.eu-west-3.amazonaws.com/2019/06/OLAIAN-SURF-girl-spiaggia-640x427.jpg",
+      "Una settimana tra oceano, surf, surf skate, trekking, natura e nuove amicizie queer.",
+    image: "LASCIA QUI L’IMMAGINE CHE HAI GIÀ",
   },
 
   {
