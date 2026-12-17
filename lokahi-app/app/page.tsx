@@ -48,7 +48,8 @@ const trips = [
       "https://docs.google.com/forms/d/e/1FAIpQLScy2OaCKh1EJCoa37mY-43ilQyZfKj7D9snT-cIyAVGiTV3Hg/viewform?usp=publish-editor",
     description:
       "Una settimana tra oceano, surf, surf skate, trekking, natura e nuove amicizie queer.",
-    image: "LASCIA QUI L’IMMAGINE CHE HAI GIÀ",
+    image:
+      "https://4action.s3.eu-west-3.amazonaws.com/2019/06/OLAIAN-SURF-girl-spiaggia-640x427.jpg",
   },
 
   {
@@ -348,7 +349,6 @@ export default function Home() {
                         </a>
                       )}
                     </div>
-
                     <div className="p-5 sm:p-7">
                       <p className="text-sm text-[#77716b]">
                         {trip.dates}
