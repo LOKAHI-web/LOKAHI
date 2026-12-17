@@ -39,18 +39,18 @@ const trips = [
     image:
       "https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=1400&q=85",
   },
-  {
-    destination: "Surf Week Fuerteventura",
-    dates: "6 gennaio 2027 - 12 gennaio 2027",
-    status: "Sold out",
-    href: "/Viaggi/Fuerteventura-gennaio",
-    waitlistHref:
-      "https://docs.google.com/forms/d/e/1FAIpQLScy2OaCKh1EJCoa37mY-43ilQyZfKj7D9snT-cIyAVGiTV3Hg/viewform?usp=publish-editor",
-    description:
-      "Una settimana tra oceano, surf, surf skate, trekking, natura e nuove amicizie queer.",
-    image:
-      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=1400&q=85",
-  },
+{
+  destination: "Surf Week Fuerteventura",
+  dates: "6 gennaio 2027 - 12 gennaio 2027",
+  status: "Sold out",
+  href: "/Viaggi/Fuerteventura-gennaio",
+  waitlistHref:
+    "https://docs.google.com/forms/d/e/1FAIpQLScy2OaCKh1EJCoa37mY-43ilQyZfKj7D9snT-cIyAVGiTV3Hg/viewform?usp=publish-editor",
+  description:
+    "Una settimana tra oceano, surf, surf skate, trekking, natura e nuove amicizie queer.",
+  image:
+    "https://4action.s3.eu-west-3.amazonaws.com/2019/06/OLAIAN-SURF-girl-spiaggia-640x427.jpg",
+},
 
   {
     destination: "Thailandia",
