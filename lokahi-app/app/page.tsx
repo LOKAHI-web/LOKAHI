@@ -336,6 +336,17 @@ export default function Home() {
                       <span className="absolute left-4 top-4 rounded-full bg-[#ef8b43] px-5 py-2.5 text-sm font-bold text-[#402216]">
                         {trip.status}
                       </span>
+                      {trip.waitlistHref && (
+                        <a
+                          href={trip.waitlistHref}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(event) => event.stopPropagation()}
+                          className="absolute right-4 top-4 z-20 rounded-full border-2 border-[#ef8b43] bg-white px-5 py-2.5 text-sm font-bold text-[#402216] transition hover:bg-[#ef8b43]"
+                        >
+                          Lista d’attesa
+                        </a>
+                      )}
                     </div>
 
                     <div className="p-5 sm:p-7">
