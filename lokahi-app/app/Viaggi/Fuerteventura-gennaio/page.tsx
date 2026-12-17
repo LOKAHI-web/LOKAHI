@@ -10,8 +10,7 @@ export default function FuerteventuraGennaioPage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage:
-              "url('INCOLLA QUI LO STESSO LINK DELL’IMMAGINE DELLA CARD')",
+            backgroundImage:"https://4action.s3.eu-west-3.amazonaws.com/2019/06/OLAIAN-SURF-girl-spiaggia-640x427.jpg",
           }}
         />
 
