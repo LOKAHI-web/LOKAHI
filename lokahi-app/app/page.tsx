@@ -49,7 +49,7 @@ const trips = [
     description:
       "Una settimana tra oceano, surf, surf skate, trekking, natura e nuove amicizie queer.",
     image:
-      "https://4action.s3.eu-west-3.amazonaws.com/2019/06/OLAIAN-SURF-girl-spiaggia-640x427.jpg",
+      "https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=1400&q=85",
   },
 
   {
