@@ -10,7 +10,8 @@ export default function FuerteventuraGennaioPage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage:"https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=1400&q=85",
+            backgroundImage:
+              "url('https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=1400&q=85')",
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#101c24]/95 via-[#173a4a]/55 to-[#101c24]/25" />
