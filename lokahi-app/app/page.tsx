@@ -366,26 +366,6 @@ export default function Home() {
                       </span>
                     </div>
                   </a>
-                  {(
-                    trip.destination === "Mercatini di Natale" ||
-                    (
-                      trip.destination === "Surf Week Fuerteventura" &&
-                      trip.status === "Sold out"
-                    )
-                  ) && (
-                      <a
-                        href={
-                          trip.destination === "Mercatini di Natale"
-                            ? "https://docs.google.com/forms/d/e/1FAIpQLSexJM5f7kKVvcRwE2p-svMQUFLNNO8LiYNSiaMkxGmz-SxDvg/viewform?usp=header"
-                            : "https://docs.google.com/forms/d/e/1FAIpQLSd-wUIbJMkpikHz5C3EYJAWxxksDIVONgUrlS7A9ZjZ3KuzXw/viewform?usp=publish-editor"
-                        }
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="absolute right-4 top-4 z-20 rounded-full border-2 border-[#ef8b43] bg-white px-4 py-2 text-sm font-bold text-[#402216] shadow-lg transition hover:scale-105 hover:bg-[#402216] hover:text-white"
-                      >
-                        Lista d’attesa
-                      </a>
-                    )}
                 </div>
               ))}
           </div>
