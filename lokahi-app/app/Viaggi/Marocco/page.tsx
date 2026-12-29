@@ -293,48 +293,36 @@ export default function MaroccoPage() {
                             </p>
                         </div>
 
-                        <div className="rounded-[30px] bg-white p-8 shadow-lg">
-                            <span className="inline-flex rounded-full bg-[#ef8b43] px-5 py-2 text-sm font-bold text-[#402216]">
+                        <div className="rounded-3xl bg-white p-8 shadow-lg">
+                            <span className="inline-flex rounded-full bg-[#ef8b43] px-4 py-2 text-sm font-bold">
                                 Ritorno
                             </span>
 
-                            <p className="mt-8 text-lg font-bold text-[#402216]">
+                            <p className="mt-6 text-lg font-semibold">
                                 Sabato 3 aprile 2027
                             </p>
 
-                            <div className="mt-6 grid grid-cols-[1fr_auto_1fr] items-center gap-5">
+                            <div className="mt-4 flex items-center justify-between gap-4">
                                 <div>
-                                    <p className="text-4xl font-black text-[#402216]">
-                                        17:30
-                                    </p>
-                                    <p className="mt-2 text-lg text-[#6d6964]">
-                                        Agadir
-                                    </p>
-                                    <p className="text-sm text-[#6d6964]">
-                                        AGA
-                                    </p>
+                                    <p className="text-4xl font-bold">17:30</p>
+                                    <p className="mt-2 text-[#6d6964]">Agadir</p>
+                                    <p className="text-sm text-[#6d6964]">AGA</p>
                                 </div>
 
-                                <div className="text-center text-4xl" aria-hidden="true">
-                                    ✈️
-                                </div>
+                                <span className="text-3xl">✈️</span>
 
                                 <div className="text-right">
-                                    <p className="text-4xl font-black text-[#402216]">
-                                        23:00
-                                    </p>
-                                    <p className="mt-2 text-lg text-[#6d6964]">
+                                    <p className="text-4xl font-bold">23:00</p>
+                                    <p className="mt-2 text-[#6d6964]">
                                         Milano Bergamo
                                     </p>
-                                    <p className="text-sm text-[#6d6964]">
-                                        BGY
-                                    </p>
+                                    <p className="text-sm text-[#6d6964]">BGY</p>
                                 </div>
                             </div>
 
-                            <div className="mt-8 border-t border-[#402216]/10 pt-5 text-[#6d6964]">
+                            <p className="mt-6 border-t border-[#402216]/10 pt-5 text-sm text-[#6d6964]">
                                 Volo Ryanair FR 3274 · Durata 3 ore e 30 minuti
-                            </div>
+                            </p>
                         </div>
                     </div>
 
