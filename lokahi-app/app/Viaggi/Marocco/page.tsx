@@ -293,37 +293,48 @@ export default function MaroccoPage() {
                             </p>
                         </div>
 
-                        <div className="rounded-3xl bg-white p-8 shadow-lg">
-                            <span className="inline-flex rounded-full bg-[#ef8b43] px-4 py-2 text-sm font-bold">
+                        <div className="rounded-[30px] bg-white p-8 shadow-lg">
+                            <span className="inline-flex rounded-full bg-[#ef8b43] px-5 py-2 text-sm font-bold text-[#402216]">
                                 Ritorno
                             </span>
 
-                            <p className="mt-6 text-lg font-semibold">
+                            <p className="mt-8 text-lg font-bold text-[#402216]">
                                 Sabato 3 aprile 2027
                             </p>
 
-                            <div className="mt-4 flex items-center justify-between gap-4">
+                            <div className="mt-6 grid grid-cols-[1fr_auto_1fr] items-center gap-5">
                                 <div>
-                                    <p className="text-4xl font-bold">19:55</p>
-                                    <p className="mt-2 text-[#6d6964]">Agadir</p>
-                                </div>
-
-                                <span className="text-3xl">✈️</span>
-
-                                <div className="text-right">
-                                    <p className="text-4xl font-bold">01:25</p>
-                                    <p className="mt-2 text-[#6d6964]">
-                                        Milano Malpensa
+                                    <p className="text-4xl font-black text-[#402216]">
+                                        17:30
+                                    </p>
+                                    <p className="mt-2 text-lg text-[#6d6964]">
+                                        Agadir
                                     </p>
                                     <p className="text-sm text-[#6d6964]">
-                                        Domenica 4 aprile
+                                        AGA
+                                    </p>
+                                </div>
+
+                                <div className="text-center text-4xl" aria-hidden="true">
+                                    ✈️
+                                </div>
+
+                                <div className="text-right">
+                                    <p className="text-4xl font-black text-[#402216]">
+                                        23:00
+                                    </p>
+                                    <p className="mt-2 text-lg text-[#6d6964]">
+                                        Milano Bergamo
+                                    </p>
+                                    <p className="text-sm text-[#6d6964]">
+                                        BGY
                                     </p>
                                 </div>
                             </div>
 
-                            <p className="mt-6 border-t border-[#402216]/10 pt-5 text-sm text-[#6d6964]">
-                                Volo Wizz Air W46438 · Durata 3 ore e 30 minuti
-                            </p>
+                            <div className="mt-8 border-t border-[#402216]/10 pt-5 text-[#6d6964]">
+                                Volo Ryanair FR 3274 · Durata 3 ore e 30 minuti
+                            </div>
                         </div>
                     </div>
 
@@ -529,7 +540,7 @@ export default function MaroccoPage() {
                         </div> */}
                         </div>
                     </div>
-                   {/* 
+                    {/* 
                     <p className="mt-10 text-lg font-semibold">
                         Blocca il tuo posto cliccando sul pulsante in basso.
                     </p>
@@ -538,7 +549,7 @@ export default function MaroccoPage() {
             </section>
 
             {/* PULSANTE FISSO CHE SEGUE LO SCORRIMENTO */}
-           {/*
+            {/*
             <a
                 href="https://docs.google.com/forms/d/e/1FAIpQLSdZBnupo594iAPu8DS9_Ydzt_nIOV-yLgqZwFIMPUUy4Lxb0A/viewform?usp=header"
                 target="_blank"
